@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>bs3</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" 
+    rel="stylesheet" >
+</head>
+<body>
+    <h1>Example heading <span class="badge text-bg-secondary">New</span></h1>
+
+    <button type="button" class="btn btn-primary">Notifications
+    <span class="badge text-bg-secondary">4</span></button>
+
+    <button type="button" class="btn btn-primary position-relative">Inbox
+    <span class="position-absolute top-0 start-100 translate-middle badge rounded-pill bg-danger"> 99+
+
+    <span class="visually-hidden">Unread messages</span>
+    </span>
+    </button>
+    
+<br/><br/>
+    <div class="card" style="width: 300px;">
+        <img src="flowers.webp" alt="" class="card-img-top">
+        <div class="card-body">
+            <h5 class="card-title">Flowers</h5>
+            <p class="card-text">Flowers gives fragrance and fresh feel</p>
+            <a href="#" class="btn btn-primary">Buy this!!</a>
+        </div>
+    </div>
+
+  
+<div class="carousel slide carousel-fade" id="example" data-bs-ride="carousel">
+    <div class="carousel-indicators">
+        <button type="button" data-bs-target="#example"
+         data-bs-slide-to="0" class="active" 
+         aria-current="true" aria-label="slide 1"></button>
+          <button type="button" data-bs-target="#example"
+         data-bs-slide-to="1" 
+         aria-current="true" aria-label="slide 2"></button>
+          <button type="button" data-bs-target="#example"
+         data-bs-slide-to="2" 
+         aria-current="true" aria-label="slide 3"></button>
+         
+    </div>
+    <div class="carousel-inner">
+        <div class="carousel-item active">
+            <img src="flowers.webp" alt="" class="d-block w-100">
+            <div class="carousel-caption d-none d-md-block">
+                <h5>First slide</h5>
+                <p>some description</p>
+            </div>
+        </div>
+        <div class="carousel-item active">
+            <img src="flowers.webp" alt="" class="d-block w-100">
+            <div class="carousel-caption d-none d-md-block">
+                <h5>First slide</h5>
+                
+            </div>
+        </div>
+        <div class="carousel-item active">
+            <img src="flowers.webp" alt="" class="d-block w-100">
+            <div class="carousel-caption d-none d-md-block">
+                <h5>First slide</h5>
+                <p>some description</p>
+            </div>
+        </div>
+</div>
+        <button class="carousal-control-prev" data-bs-target="#example" data-bs-slide="prev">
+            <span class="carousal-control-prev-icon" aria-hidden="true"></span>
+        </button>
+
+        <button class="carousal-control-next" data-bs-target="#example" 
+        data-bs-slide="carousal-control-next">
+             <span class="carousal-control-next-icon" aria-hidden="true"></span></button>
+    </div>
+
+<br/><br/>
+    <button class="btn btn-primary" type="button" data-bs-toggle = "collapse"
+    id = "#collapse example" aria-expanded="false"
+    aria-control = "collapse example">Button</button>
+
+    <div class="collapse" id="#collapse example">
+        <div class="card card-body">
+            some placeholder content for the collapse component.
+        </div>
+    </div>
+
+    <br/><br/>
+
+    <div class="dropdown">
+        <button class="btn btn-primary dropdown-toggle" type="button"
+        data-bs-toggle="dropdown" aria-expanded="false"> Dropdown button
+    </button>
+
+    <ul class="dropdown-menu">
+        <li> <a class="dropdown-item" href="#">Action</a>
+        </li>
+        <li> <a class="dropdown-item" href="#">Reaction</a>
+        </li>
+        <li> <a class="dropdown-item" href="#">Sensation</a>
+        </li>
+    </ul>
+    </div>
+
+    <br/>
+    <button type="button" class="btn btn-primary" 
+    data-bs-toggle="modal" data-bs-target="#exampleModal">Launch demo modal</button>
+
+    <div class="modal fade" id="exampleModal" tabindex="-1" 
+    aria-labelledby="exampleModallabel" aria-hidden="true">
+      <div class="modal-dialog">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h1 class="modal-title fs-5" id="exampleModallabel">Danger zone</h1>
+                    <button type="button" class="btn-close" 
+                    data-bs-dismiss="modal" aria-label="close"></button>
+                </div>
+                <div class="modal-body">Are you sure ypu want to delete??</div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-secondary" data-bs-dismiss="modal"> close</button>
+                    <button type="button" class=" btn btn-danger">Delete</button>
+                </div>
+            </div>
+      </div>
+    </div>
+    <br/><br/>
+
+    <nav class="navbar navbar-expand - lg bg-primary">
+        <div class="container-fluid">
+            <a href="#" class="navbar-brand">Navbar</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+            data-bs-target="#navbarNav">
+            <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav">
+                    <li class="nav-item">
+                        <a href="#" class="nav-link active" aria-current="page">Home</a>
+                    </li>
+                    <li class="nav-item">
+                         <a href="#" class="nav-link"> Features</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+<br/>
+    <nav aria-label="">
+        <ul class="pagination">
+            <li class="page-item">
+                <a href="#" class="page-link">Previous</a>
+            </li>
+            <li class="page-item">
+                <a href="#" class="page-link">1</a>
+            </li>
+            <li class="page-item active">
+                <a href="#" class="page-link" aria-current="page">2</a>
+            </li>
+            <li class="page-item">
+                <a href="#" class="page-link">3</a>
+            </li>
+            <li class="page-item">
+                <a href="#" class="page-link">Next</a>
+            </li>
+        </ul>
+    </nav>
+    
+</body>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js">   
+ </script>
+</html>
